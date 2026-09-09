@@ -4,3 +4,4 @@ dev.log
 dev.err.log
 *.local
 .DS_Store
+config.bat
